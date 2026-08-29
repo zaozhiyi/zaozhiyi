@@ -7,7 +7,7 @@
 <br />
 
 <a href="https://tokscale.ai/u/zaozhiyi">
-  <img src="https://tokscale.ai/api/embed/zaozhiyi/svg?template=minimal&color=blue&theme=dark&graph=1&rank=percent&tokens=compact&cost=compact" alt="Zhoeyi's AI token usage" />
+  <img width="100%" src="https://tokscale.ai/api/embed/zaozhiyi/svg?template=classic&color=blue&theme=dark&graph=1&rank=percent&tokens=full&cost=compact" alt="Zhoeyi's AI token usage" />
 </a>
 
 <br />
