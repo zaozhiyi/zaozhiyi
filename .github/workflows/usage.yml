@@ -1,0 +1,25 @@
+name: Refresh token chart
+on:
+  schedule:
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  chart:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 scripts/usage.py
+      - name: Publish chart only when changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          path="repos/$GITHUB_REPOSITORY/contents/usage.svg"
+          sha=$(gh api "$path?ref=usage" --jq .sha)
+          if [ "$(git hash-object usage.svg)" != "$sha" ]; then
+            gh api -X PUT "$path" -f branch=usage -f sha="$sha" -f message="Refresh token chart" -f content="$(base64 -w0 usage.svg)" --silent
+          fi
