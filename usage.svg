@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910 198" width="910" height="198" role="img" aria-labelledby="title">
-<title id="title">Tokscale · 34,141,606,519 tokens through 2026-12-16 · 8,370,426,900 in the last 30 days</title>
+<title id="title">Tokscale · 34,474,934,398 tokens through 2026-12-16 · 8,703,754,779 in the last 30 days</title>
 <rect width="910" height="198" fill="#f7f1e7"/>
 <g fill="#721e2a" font-family="Helvetica Neue, Arial, sans-serif">
 <g font-size="17" letter-spacing="2">
 <text x="31" y="39">TOTAL TOKENS</text>
 <text x="368" y="39">LAST 30 DAYS</text>
 </g>
-<text x="26" y="133" font-family="Baskerville, Times New Roman, serif" font-size="92" letter-spacing="-4">34.14B</text>
-<text x="871" y="40" text-anchor="end" font-family="Baskerville, Times New Roman, serif" font-size="32">8.37B</text>
+<text x="26" y="133" font-family="Baskerville, Times New Roman, serif" font-size="92" letter-spacing="-4">34.47B</text>
+<text x="871" y="40" text-anchor="end" font-family="Baskerville, Times New Roman, serif" font-size="32">8.70B</text>
 <path d="M328 28V172" stroke="#d4b7ae"/>
 <rect x="368" y="60" width="11" height="83" rx="2" fill="#741f2b"/>
 <rect x="385" y="85" width="11" height="58" rx="2" fill="#ad5960"/>
@@ -38,7 +38,7 @@
 <rect x="810" y="138" width="11" height="5" rx="2" fill="#ad5960"/>
 <rect x="827" y="125" width="11" height="18" rx="2" fill="#ad5960"/>
 <rect x="844" y="132" width="11" height="11" rx="2" fill="#ad5960"/>
-<rect x="861" y="141" width="11" height="2" rx="2" fill="#ad5960"/>
+<rect x="861" y="103" width="11" height="40" rx="2" fill="#ad5960"/>
 <g font-size="17" fill="#76544c">
 <text x="31" y="175">Tokscale  ·  2026-12-16</text>
 <text x="368" y="175">Nov 17</text>
